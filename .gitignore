@@ -1,0 +1,10 @@
+*.pdf
+*.pptx
+*.zip
+*.gz
+*.csv
+__pycache__/
+archive/
+archive (1)/
+DD.py
+project_paper.md
